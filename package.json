@@ -1,0 +1,22 @@
+{
+  "name": "ww-fa-icon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WeWeb coded component for Font Awesome Pro 7 Classic webfont icons.",
+  "type": "module",
+  "scripts": {
+    "build": "weweb build --name=fa-icon --type=wwobject",
+    "serve": "weweb serve",
+    "test": "node --test"
+  },
+  "keywords": [
+    "weweb",
+    "coded-component",
+    "font-awesome",
+    "webfont",
+    "icon"
+  ],
+  "devDependencies": {
+    "@weweb/cli": "3.8.17"
+  }
+}
